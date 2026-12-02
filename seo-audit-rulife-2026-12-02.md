@@ -208,3 +208,24 @@ Replace "Rulife Team" with real founder or author bylines where possible; first-
 - Statistics on AI citations and brand mentions come from third-party studies, not from Google.
 
 **What the next audit should check:** whether Google has dropped the Shopify-era titles; whether review stars are back; whether any commercial keyword has reached the top 20; Search Console Crawl Stats for blocked or 403 responses; and whether the honey decision took effect.
+
+---
+
+## 5. Changes made (2 Dec 2026)
+
+**Correction to finding S1 ("reviews lost in the migration"):** the Shopify reviews were *not* lost. Code Snippet 6 already shows 152 imported Judge.me reviews on the product pages, labelled "Imported review". They are deliberately left out of Google review schema, and 436 reviews that reuse the same text under different names were excluded. That is the right call, because marking up imported or duplicated reviews risks a manual action. The 4.0★ / 105 votes in Google's results came from the old Shopify store's markup. The recommendation becomes: collect new, genuine on-site reviews (e.g. a post-delivery review request email via Klaviyo). Do not mark up the imported ones.
+
+**Honey content removed:**
+- 20 honey posts moved to WordPress Trash (recoverable for 30 days): 17 Health & Wellness articles and 3 recipes.
+- 20 "410 Gone" rules added in the Redirection plugin (group "Redirections", titled "Honey discontinued – post removed (Dec 2026)"), so Google drops the URLs quickly. Checked live: they return 410.
+- Links to these posts appeared only in the automatic "related posts" and blog-list widgets, which no longer show trashed posts. Site cache cleared.
+- Not changed: 9 older Shopify honey *product/collection* redirects still 301 to /shop/ (e.g. `/products/wild-forest-honey`). Consider switching them to 410 as well.
+
+**Point 5, collection pages (Code Snippet 32, switch off to undo):**
+- Ghee, Cold Pressed Oils, Seeds & Superfoods and Combos: a "Compare sizes and prices" table read live from WooCommerce (price and price per 100 ml or 100 g), plus "how to check quality" and "which size / which oil" sections linking to existing guides and /quality/. Placed between the product grid and the existing buying guide (Snippet 7).
+- /shop/: a new "What Rulife makes" intro, links to each collection and an "Every size and price" table.
+- New buy-intent titles and meta descriptions on all five collection pages (e.g. "Buy A2 Desi Cow Ghee Online – Bilona, Lab Tested | Rulife"). The /shop/ title changed; its existing meta description was kept.
+- Every claim in the new copy comes from the site's existing product pages and guides. Price claims were checked against live prices: larger sizes are cheaper per unit, and each combo is cheaper than buying the ghee and oil separately.
+- Checked live: all pages return 200, there is no sideways scroll on a 390 px phone, and product pages and posts are unaffected.
+
+**Point 6 (expert authorship): waiting on details.** See the open questions in the conversation.
